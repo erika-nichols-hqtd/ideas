@@ -1,0 +1,2 @@
+# ideas
+self-hosting everything.
